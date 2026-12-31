@@ -25,6 +25,6 @@ The goal of AI Hub is to make discovering and exploring Artificial Intelligence 
 
 Created by Tanuja Makde.
 ## 🌐 Live Demo
-[Click here to visit AI Hub](https://https://ai-app-cm9ag3ccaqbyrzqvqy4lv2.streamlit.app/)
+[Click here to visit AI Hub](https://https//ai-app-cm9ag3ccaqbyrzqvqy4lv2.streamlit.app/)
 
 
